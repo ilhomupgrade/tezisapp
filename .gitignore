@@ -1,0 +1,29 @@
+# Игнорирование виртуальной среды Python
+venv/
+.venv/
+
+
+# Игнорирование файлов с окружением
+.env
+
+
+# Игнорирование скомпилированных файлов Python
+__pycache__/
+**/__pycache__/
+
+# Игнорирование настроек проекта для PyCharm
+.idea/
+**/.idea/
+
+logs
+log.txt
+bot/log.txt
+data/
+logs/**
+!logs/.gitkeep
+bot/bot_utils/logs/**
+!bot/bot_utils/logs/.gitkeep
+bot/download/**
+!bot/download/.gitkeep
+bot/download_pdf/**
+!bot/download_pdf/.gitkeep

@@ -1,0 +1,20 @@
+aiogram==3.13.1
+aiosqlite==0.20.0
+alembic==1.13.3
+loguru==0.7.2
+pydantic-settings==2.5.2
+SQLAlchemy==2.0.35
+markdown2
+telegraph
+telegraph[aio]
+aiohttp
+moviepy==1.0.3
+openai==1.55.0
+httpx<0.28
+pydub
+yadisk
+yadisk[async_files, aiohttp]
+gdown
+python-magic
+reportlab==4.2.5
+python-dateutil
