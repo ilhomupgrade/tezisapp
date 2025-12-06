@@ -1,0 +1,31 @@
+# Core Dependencies
+aiogram==3.13.1
+aiosqlite==0.20.0
+sqlalchemy==2.0.35
+alembic==1.13.3
+
+# AI & NLP
+openai==1.55.0
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.9.2
+pydantic-settings==2.5.2
+loguru==0.7.2
+
+# Scheduling
+apscheduler==3.10.4
+
+# Date & Time
+python-dateutil==2.9.0
+pytz==2024.1
+
+# Testing
+pytest==8.3.3
+pytest-asyncio==0.24.0
+pytest-mock==3.14.0
+
+# Development
+black==24.8.0
+ruff==0.6.9
+mypy==1.11.2
